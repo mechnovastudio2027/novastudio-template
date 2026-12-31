@@ -1,19 +1,14 @@
-# MechNova Technologies — Premium Website
+# MechNova Technologies — Forminit Contact Form Update
 
-A complete responsive website redesign in a cinematic automotive-inspired visual language.
+This package keeps the existing MechNova Technologies website design and connects the existing contact form to Forminit.
 
-## Brand update\n- Custom metallic-gold interlocking MN emblem with circular motion arc.\n\n## Includes
-- Full-screen cinematic SUV hero
-- Premium black and metallic-gold visual system throughout
-- Five services: Website Design, Web Development, AI Automation, Automotive Engineering, Cloud Solutions
-- Animated service rows, capability illustrations, process section and contact section
-- Responsive mobile navigation and reveal animations
+## Files
+- `index.html`
+- `styles.css`
+- `script.js`
+- `assets/`
 
-## Deploy to GitHub Pages / Cloudflare Pages
-Upload `index.html`, `styles.css`, `script.js`, and the complete `assets` folder to the repository root.
+## Deploy
+Extract this ZIP and upload the files and complete `assets` folder to the root of the existing GitHub repository, replacing the matching old files. Commit the changes and wait for Cloudflare Pages to deploy.
 
-## Before going public
-1. Replace `YOUR-BUSINESS-EMAIL@example.com` in `script.js` with an official business email.
-2. The contact form currently opens the visitor's email application; it does not store or send enquiries through a server.
-3. Use only real, deliverable services and replace any concept visuals or claims with verified work.
-4. Confirm the rights and suitability of all images and content before commercial use.
+The Forminit form ID is configured in `script.js`. Do not share the Form ID publicly if you prefer to keep it private.
