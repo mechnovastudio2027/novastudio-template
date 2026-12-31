@@ -2,7 +2,7 @@
 
 A complete responsive website redesign in a cinematic automotive-inspired visual language.
 
-## Includes
+## Brand update\n- Custom metallic-gold interlocking MN emblem with circular motion arc.\n\n## Includes
 - Full-screen cinematic SUV hero
 - Premium black and metallic-gold visual system throughout
 - Five services: Website Design, Web Development, AI Automation, Automotive Engineering, Cloud Solutions
