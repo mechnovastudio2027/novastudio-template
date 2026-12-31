@@ -1,4 +1,4 @@
-# NovaStudio Template License (Draft)
+# MechNova Studio Template License (Draft)
 
 Copyright (c) 2026, the original author of this template.
 
