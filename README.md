@@ -1,6 +1,13 @@
-# MechNova Studio — Premium Website Template
+# MechNova Technologies — Website
 
-A responsive, dark luxury-style studio website with a futuristic automotive hero visual, gold accents, services, concept portfolio, studio story, process and contact section.
+A responsive, premium black-and-metallic-gold website with a futuristic automotive hero visual.
+
+## Services showcased
+- Website Design
+- Web Development
+- AI Automation
+- Automotive Engineering (CAD / CAE)
+- Cloud Solutions
 
 ## Files
 - `index.html` — page structure and content
@@ -11,5 +18,9 @@ A responsive, dark luxury-style studio website with a futuristic automotive hero
 ## Deploy
 Upload all files and the `assets` folder to the root of your GitHub repository. Cloudflare Pages can deploy from the connected repository.
 
-## Before commercial use
-This is a demo template. Replace the example portfolio items, contact email (`hello@example.com`), company claims and any sample content. The contact form is front-end demo only and does not send messages until connected to a form service or backend. Confirm you have rights to any assets and review the included license before resale.
+## Before publishing or selling services
+- Add a real business email and approved contact details.
+- Connect the enquiry form to a form service or backend; it is currently a front-end demo and does not send messages.
+- Replace fictional concept portfolio entries with verified work or label them clearly as concepts.
+- Confirm rights to all assets and review the included license.
+- Only advertise services and delivery capabilities that you can actually provide.
