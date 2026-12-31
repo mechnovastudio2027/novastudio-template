@@ -7,23 +7,27 @@ if(contactForm){
   const FORM_ID='k2oqc9xp9na';
   const formStatus=document.getElementById('form-status');
   const submitButton=contactForm.querySelector('button[type="submit"]');
+  const showFormStatus=(message,state='')=>{
+    formStatus.textContent=message;
+    formStatus.className=`form-note${state ? ` status-${state}` : ''}`;
+  };
   contactForm.addEventListener('submit',async(e)=>{
     e.preventDefault();
     const originalButtonText=submitButton.innerHTML;
     submitButton.disabled=true;
     submitButton.textContent='Sending...';
-    formStatus.textContent='Sending your enquiry...';
+    showFormStatus('Sending your enquiry...', 'sending');
     try{
       const formData=new FormData(contactForm);
       const {data,error}=await forminit.submit(FORM_ID,formData);
       if(error){
-        formStatus.textContent=error.message || 'Sorry, your enquiry could not be sent. Please try again.';
+        showFormStatus(error.message || 'Sorry, your enquiry could not be sent. Please try again.', 'error');
         return;
       }
-      formStatus.textContent='Thank you! Your enquiry has been sent successfully.';
       contactForm.reset();
+      showFormStatus('Thank you for contacting MechNova Technologies. Your enquiry has been received. Our team will review your message and get back to you shortly.', 'success');
     }catch(err){
-      formStatus.textContent='Something went wrong. Please try again in a moment.';
+      showFormStatus('Something went wrong. Your enquiry could not be sent. Please try again in a moment.', 'error');
     }finally{
       submitButton.disabled=false;
       submitButton.innerHTML=originalButtonText;
