@@ -1,26 +1,19 @@
-# MechNova Technologies — Website
+# MechNova Technologies — Premium Website
 
-A responsive, premium black-and-metallic-gold website with a futuristic automotive hero visual.
+A complete responsive website redesign in a cinematic automotive-inspired visual language.
 
-## Services showcased
-- Website Design
-- Web Development
-- AI Automation
-- Automotive Engineering (CAD / CAE)
-- Cloud Solutions
+## Includes
+- Full-screen cinematic SUV hero
+- Premium black and metallic-gold visual system throughout
+- Five services: Website Design, Web Development, AI Automation, Automotive Engineering, Cloud Solutions
+- Animated service rows, capability illustrations, process section and contact section
+- Responsive mobile navigation and reveal animations
 
-## Files
-- `index.html` — page structure and content
-- `styles.css` — responsive styling
-- `script.js` — mobile navigation and demo contact-form behavior
-- `assets/mechnova-hero.png` — hero artwork
+## Deploy to GitHub Pages / Cloudflare Pages
+Upload `index.html`, `styles.css`, `script.js`, and the complete `assets` folder to the repository root.
 
-## Deploy
-Upload all files and the `assets` folder to the root of your GitHub repository. Cloudflare Pages can deploy from the connected repository.
-
-## Before publishing or selling services
-- Add a real business email and approved contact details.
-- Connect the enquiry form to a form service or backend; it is currently a front-end demo and does not send messages.
-- Replace fictional concept portfolio entries with verified work or label them clearly as concepts.
-- Confirm rights to all assets and review the included license.
-- Only advertise services and delivery capabilities that you can actually provide.
+## Before going public
+1. Replace `YOUR-BUSINESS-EMAIL@example.com` in `script.js` with an official business email.
+2. The contact form currently opens the visitor's email application; it does not store or send enquiries through a server.
+3. Use only real, deliverable services and replace any concept visuals or claims with verified work.
+4. Confirm the rights and suitability of all images and content before commercial use.
