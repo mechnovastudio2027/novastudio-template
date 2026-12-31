@@ -7,6 +7,20 @@ if(contactForm){
   const FORM_ID='k2oqc9xp9na';
   const formStatus=document.getElementById('form-status');
   const submitButton=contactForm.querySelector('button[type="submit"]');
+  const serviceSelect=contactForm.querySelector('select[name="fi-select-service"]');
+
+  // Selecting a service card takes the visitor to the enquiry form
+  // and preselects the matching service in the form.
+  document.querySelectorAll('.service-row').forEach(row=>{
+    row.addEventListener('click',()=>{
+      const serviceName=row.querySelector('.service-copy h3')?.textContent.trim();
+      if(!serviceName || !serviceSelect) return;
+      const matchingOption=[...serviceSelect.options].find(option=>
+        option.value===serviceName || option.textContent.trim()===serviceName
+      );
+      if(matchingOption) serviceSelect.value=matchingOption.value;
+    });
+  });
   const showFormStatus=(message,state='')=>{
     formStatus.textContent=message;
     formStatus.className=`form-note${state ? ` status-${state}` : ''}`;
